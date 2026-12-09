@@ -214,7 +214,10 @@ bool Memory::InitDMA(bool memMap, bool debug)
 		DMA_INITIALIZED = TRUE;
 	}
 	else
+	{
 		LOG("DMA already initialized!\n");
+	}
+	return true;
 }
 
 bool Memory::InitProcess(std::string process_name, bool memMap, bool debug)
